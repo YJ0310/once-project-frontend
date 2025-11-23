@@ -1,0 +1,3 @@
+[submodule "once-project-backend"]
+	path = once-project-backend
+	url = https://github.com/YJ0310/once-project-backend.git
